@@ -1,28 +1,8 @@
 {
   "frames": {
-    "decor-leaf": {
-      "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 256,
-        "h": 256
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 256,
-        "h": 256
-      },
-      "sourceSize": {
-        "w": 256,
-        "h": 256
-      }
-    },
     "decor-leaf-birch": {
       "frame": {
-        "x": 256,
+        "x": 0,
         "y": 0,
         "w": 256,
         "h": 256
@@ -42,7 +22,7 @@
     },
     "treat-clover": {
       "frame": {
-        "x": 512,
+        "x": 256,
         "y": 0,
         "w": 256,
         "h": 256
@@ -67,7 +47,7 @@
     "image": "cozy-atlas.webp",
     "format": "RGBA8888",
     "size": {
-      "w": 768,
+      "w": 512,
       "h": 256
     },
     "scale": "1"
