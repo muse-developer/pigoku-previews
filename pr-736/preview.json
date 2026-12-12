@@ -1,7 +1,1 @@
-{
-  "pr": 736,
-  "headSha": "cc0a32ae3e9c76ee999d1869c70f43c6255cb64e",
-  "buildKey": "cc0a32ae3e9c76ee999d1869c70f43c6255cb64e:4f43d9fbd366943c7dd92f63794753b268e3009a39a8975633ebc06a0cdcec4f:v24.22.1:qa",
-  "source": "https://github.com/amironau/piglet-puzzle/pull/736",
-  "builtAt": "2026-12-12T15:47:49.072Z"
-}
+{"pr":736,"head":"3e5546bcf1999ddd2455ff22be889e02e69ef5b5","headSha":"3e5546bcf1999ddd2455ff22be889e02e69ef5b5","mode":"qa"}
