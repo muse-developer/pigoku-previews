@@ -1,0 +1,1 @@
+function e(e){return e.DEV===!0||e.MODE===`qa`}var t=e({BASE_URL:`/pigoku-previews/pr-735/`,DEV:!1,MODE:`qa`,PROD:!0,SSR:!1});function n(){return t&&typeof window<`u`?new URLSearchParams(window.location.search):null}function r(e,t){return e&&e!==`Boot`&&e!==`Preload`&&Object.hasOwn(t,e)?e:null}export{r as n,n as r,t};
