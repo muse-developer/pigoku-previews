@@ -1,1 +1,7 @@
-{"pr":742,"head":"93bd429ba02aed9748f3285138ae2278c638b0be","headSha":"93bd429ba02aed9748f3285138ae2278c638b0be","mode":"qa"}
+{
+  "pr": 742,
+  "headSha": "93bd429ba02aed9748f3285138ae2278c638b0be",
+  "buildKey": "93bd429ba02aed9748f3285138ae2278c638b0be:4f43d9fbd366943c7dd92f63794753b268e3009a39a8975633ebc06a0cdcec4f:v24.22.1:qa",
+  "source": "https://github.com/amironau/piglet-puzzle/pull/742",
+  "builtAt": "2026-12-13T19:32:50.720Z"
+}
