@@ -1,5 +1,7 @@
 {
   "pr": 826,
   "headSha": "72e115238bb8d087db5b71aafeeb866b115c982f",
-  "builtAt": "2026-12-24T16:13:59Z"
+  "buildKey": "72e115238bb8d087db5b71aafeeb866b115c982f:c200f887a4e07e2c2177a31ab7d39407640c37ab552afd966ce7f3b8517641b1:v24.22.1:qa",
+  "source": "https://github.com/amironau/pigoku/pull/826",
+  "builtAt": "2026-12-24T16:28:28.647Z"
 }
