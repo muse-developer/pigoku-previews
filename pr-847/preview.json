@@ -1,7 +1,1 @@
-{
-  "pr": 847,
-  "headSha": "04df9b1e747dd0661aa014fba2607478510b7ab3",
-  "buildKey": "04df9b1e747dd0661aa014fba2607478510b7ab3:c200f887a4e07e2c2177a31ab7d39407640c37ab552afd966ce7f3b8517641b1:v24.22.1:qa",
-  "source": "https://github.com/amironau/pigoku/pull/847",
-  "builtAt": "2026-12-25T08:01:21.684Z"
-}
+{"sha":"9e2d59d2c2403a5b95579c63f2ab8e499c7cf0d1","pr":847}
